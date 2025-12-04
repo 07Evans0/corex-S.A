@@ -1,0 +1,79 @@
+:root {
+  --cor-primaria: #f39c12;
+  --cor-dark: #121212;
+  --cor-fundo-card: #1a1a1a;
+  --cor-input: #2b2b2b;
+  --cor-borda: #444;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--cor-dark);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 450px;
+}
+
+.form-card {
+  background-color: var(--cor-fundo-card);
+  padding: 2.5rem;
+  border-radius: 20px;
+  border: 1px solid var(--cor-borda);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.form-logo {
+  max-width: 150px;
+  margin-bottom: 1rem;
+}
+
+.custom-input {
+  background-color: var(--cor-input);
+  border: 1px solid var(--cor-borda);
+  color: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.custom-input:focus {
+  background-color: var(--cor-input);
+  color: #fff;
+  border-color: var(--cor-primaria);
+  box-shadow: 0 0 0 0.25rem rgba(243, 156, 18, 0.25);
+}
+
+.custom-input::placeholder {
+  color: #a0a0a0;
+}
+
+.btn-warning {
+  background-color: var(--cor-primaria);
+  border-color: var(--cor-primaria);
+  color: #111;
+  font-weight: bold;
+  padding: 0.9rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+  background-color: #ffc107;
+  border-color: #ffc107;
+  transform: translateY(-2px);
+}
+
+.form-message {
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 500;
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro - CoreX Fitness</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <div class="form-card">
+        <div class="text-center mb-4">
+          <a href="index.html"
+            ><img
+              src="img/image logo.png"
+              alt="CoreX Fitness Logo"
+              class="form-logo"
+          /></a>
+          <h2 class="text-white mt-3 fw-bold">Crie sua Conta</h2>
+          <p class="text-white-50">Comece sua jornada fitness hoje.</p>
+        </div>
+        <form id="cadastroForm" novalidate>
+          <div class="mb-3">
+            <input
+              type="text"
+              class="form-control custom-input"
+              id="nameInput"
+              placeholder="Seu nome completo"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <input
+              type="email"
+              class="form-control custom-input"
+              id="emailInput"
+              placeholder="Seu melhor e-mail"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <input
+              type="password"
+              class="form-control custom-input"
+              id="passwordInput"
+              placeholder="Crie uma senha (mín. 8 caracteres)"
+              required
+            />
+          </div>
+          <div class="mb-4">
+            <input
+              type="password"
+              class="form-control custom-input"
+              id="confirmPasswordInput"
+              placeholder="Confirme sua senha"
+              required
+            />
+          </div>
+          <div id="formMessage" class="form-message mb-3 text-center"></div>
+          <div class="d-grid">
+            <button class="btn btn-warning btn-lg fw-bold" type="submit">
+              <span
+                class="spinner-border spinner-border-sm me-2"
+                role="status"
+                aria-hidden="true"
+                style="display: none"
+              ></span>
+              <span class="button-text">Cadastrar</span>
+            </button>
+          </div>
+        </form>
+        <div class="text-center mt-4">
+          <p class="text-white-50 mb-0 small">
+            Já tem uma conta?
+            <a
+              href="login.html"
+              class="fw-bold text-warning text-decoration-none"
+              >Faça login</a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+    <script src="cadastro.js"></script>
+  </body>
+</html>

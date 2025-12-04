@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CoreX Fitness - O Próximo Nível</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+        <div class="container-fluid">
+          <a class="navbar-brand ms-3" href="index.html">
+            <img src="img/image logo.png" alt="CoreX Fitness Logo" />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            title="Abrir menu de navegação"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="#sobre">Sobre</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#planos">Planos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="loja.html">Loja</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contato">Contato</a>
+              </li>
+            </ul>
+            <div class="d-flex align-items-center me-3" id="nav-auth-section">
+              <a href="login.html" class="btn btn-warning"
+                >Login / Criar Conta</a
+              >
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="container" data-aos="fade-up">
+          <h1 class="display-3 fw-bold">TRANSFORME SEU CORPO</h1>
+          <h2 class="display-5">ALCANCE O PRÓXIMO NÍVEL</h2>
+          <p class="lead mt-4 mb-5">
+            Planos a partir de R$89,90. Junte-se à CoreX Fitness e comece sua
+            jornada hoje.
+          </p>
+          <a href="#planos" class="btn btn-warning btn-lg fw-bold"
+            >Ver Planos</a
+          >
+        </div>
+      </section>
+
+      <section id="sobre" class="sobre-section">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6" data-aos="fade-right">
+              <img
+                src="img/hero.png"
+                class="img-fluid rounded-3 shadow-lg"
+                alt="Interior da academia CoreX Fitness"
+              />
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+              <h2 class="display-5 fw-bold mb-4">SOBRE NÓS</h2>
+              <p class="lead text-muted mb-4">
+                Na CoreX Fitness, acreditamos que a força vem de dentro. Nossa
+                missão é fornecer um ambiente de ponta, com equipamentos
+                modernos e instrutores qualificados, para que você possa superar
+                seus limites e alcançar seus objetivos.
+              </p>
+              <ul class="list-unstyled lead text-muted">
+                <li class="mb-2">
+                  <i class="bi bi-check-circle-fill text-warning me-2"></i>
+                  Equipamentos de última geração
+                </li>
+                <li class="mb-2">
+                  <i class="bi bi-check-circle-fill text-warning me-2"></i>
+                  Acompanhamento com profissionais
+                </li>
+                <li class="mb-2">
+                  <i class="bi bi-check-circle-fill text-warning me-2"></i>
+                  Ambiente motivador e inspirador
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="planos" class="planos-section">
+        <div class="container">
+          <div class="text-center text-white" data-aos="fade-up">
+            <h2 class="display-5 fw-bold">NOSSOS PLANOS</h2>
+            <p class="lead mb-5">
+              Escolha o plano perfeito para sua rotina e seus objetivos.
+            </p>
+          </div>
+          <div class="row">
+            <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+              <div class="card card-plan text-center h-100">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title fw-bold">PLANO BÁSICO</h3>
+                  <p class="card-price fw-bold">
+                    R$89<span class="fs-4">,90/mês</span>
+                  </p>
+                  <ul class="list-unstyled my-4">
+                    <li>Acesso à área de musculação</li>
+                    <li>Horários flexíveis</li>
+                    <li>-</li>
+                    <li>-</li>
+                  </ul>
+                  <button
+                    class="btn btn-outline-warning mt-auto fw-bold"
+                    onclick="addPlanoToCart(101, 'Plano Básico', 89.90, 'img/plano_basico.png')"
+                  >
+                    Assinar Agora
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+              <div class="card card-plan recommended text-center h-100">
+                <div class="card-header text-uppercase fw-bold">
+                  Mais Popular
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title fw-bold">PLANO INTERMEDIÁRIO</h3>
+                  <p class="card-price fw-bold">
+                    R$109<span class="fs-4">,90/mês</span>
+                  </p>
+                  <ul class="list-unstyled my-4">
+                    <li>Acesso à área de musculação</li>
+                    <li>Aulas em grupo (Zumba, Pilates)</li>
+                    <li>Acesso aos vestiários premium</li>
+                    <li>-</li>
+                  </ul>
+                  <button
+                    class="btn btn-warning mt-auto fw-bold"
+                    onclick="addPlanoToCart(102, 'Plano Intermediário', 109.90, 'img/plano_intermediario.png')"
+                  >
+                    Assinar Agora
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+              <div class="card card-plan text-center h-100">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title fw-bold">PLANO AVANÇADO</h3>
+                  <p class="card-price fw-bold">
+                    R$129<span class="fs-4">,90/mês</span>
+                  </p>
+                  <ul class="list-unstyled my-4">
+                    <li>Acesso total e irrestrito</li>
+                    <li>Todas as aulas em grupo</li>
+                    <li>Acesso aos vestiários premium</li>
+                    <li>Avaliação física mensal</li>
+                  </ul>
+                  <button
+                    class="btn btn-outline-warning mt-auto fw-bold"
+                    onclick="addPlanoToCart(103, 'Plano Avançado', 129.90, 'img/plano_avancado.png')"
+                  >
+                    Assinar Agora
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cta-loja" class="cta-loja-section">
+        <div class="container text-center" data-aos="fade-up">
+          <h2 class="display-5 fw-bold">TEMOS UMA LOJA!</h2>
+          <p class="lead my-4">
+            Equipe-se com os melhores suplementos e acessórios. <br />Tudo o que
+            você precisa para potencializar seus treinos está aqui.
+          </p>
+          <a href="loja.html" class="btn btn-warning btn-lg fw-bold"
+            >Conhecer Nossa Loja</a
+          >
+        </div>
+      </section>
+
+      <section id="contato" class="contato-section bg-dark text-white">
+        <div class="container">
+          <div class="text-center" data-aos="fade-up">
+            <h2 class="display-5 fw-bold">FALE CONOSCO</h2>
+            <p class="lead mb-5">
+              Tem alguma dúvida? Entre em contato conosco.
+            </p>
+          </div>
+          <div class="row">
+            <div
+              class="col-lg-6 mx-auto"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <form>
+                <div class="mb-3">
+                  <input
+                    type="text"
+                    class="form-control custom-input"
+                    placeholder="Seu nome"
+                  />
+                </div>
+                <div class="mb-3">
+                  <input
+                    type="email"
+                    class="form-control custom-input"
+                    placeholder="Seu email"
+                  />
+                </div>
+                <div class="mb-3">
+                  <textarea
+                    class="form-control custom-input"
+                    rows="5"
+                    placeholder="Sua mensagem"
+                  ></textarea>
+                </div>
+                <div class="text-center">
+                  <button type="submit" class="btn btn-warning fw-bold">
+                    Enviar Mensagem
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer mt-auto">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <h5>CoreX Fitness</h5>
+            <p class="text-white-50 small">
+              Sua jornada para o próximo nível começa aqui. Equipamentos de
+              ponta e os melhores profissionais.
+            </p>
+          </div>
+
+          <div class="col-lg-2 col-md-6 mb-4">
+            <h5>Navegue</h5>
+            <ul>
+              <li><a href="#sobre">Sobre Nós</a></li>
+              <li><a href="#planos">Nossos Planos</a></li>
+              <li><a href="loja.html">Loja</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h5>Ajuda</h5>
+            <ul>
+              <li><a href="#">Dúvidas Frequentes</a></li>
+              <li><a href="#">Entregas e Devoluções</a></li>
+              <li><a href="#">Fale Conosco</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h5>Redes Sociais</h5>
+            <div class="social-icons-footer">
+              <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" title="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="mb-0">
+            CoreX Fitness © 2025 - Todos os direitos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+      function addPlanoToCart(id, name, price, image) {
+        let cart = AJSON.parse(localStorage.getItem("cart")) || [];
+        const existingItem = cart.find((item) => item.id === id);
+        if (!existingItem) {
+          cart.push({ id, name, price, image, quantity: 1, type: "plan" });
+          localStorage.setItem("cart", JSON.stringify(cart));
+          alert(name + " foi adicionado ao seu carrinho!");
+          window.location.href = "carrinho.html";
+        } else {
+          alert("Este plano já está no seu carrinho!");
+        }
+      }
+    </script>
+  </body>
+</html>

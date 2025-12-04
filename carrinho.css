@@ -1,0 +1,58 @@
+ body {
+   background-color: #f8f9fa;
+   min-height: 100vh;
+   display: flex;
+   flex-direction: column;
+ }
+
+ main {
+   flex-grow: 1;
+ }
+
+ .carrinho-main {
+   padding-top: 120px;
+ }
+
+ .cart-card {
+   background-color: #ffffff;
+   border-radius: 15px;
+   padding: 2rem;
+   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+ }
+
+ .cart-item-row .product-image img {
+   max-width: 100%;
+   max-height: 100%;
+   object-fit: contain;
+ }
+
+ .payment-card {
+   background-color: #111;
+ }
+
+ .custom-input-dark {
+   background-color: #2b2b2b;
+   border: 1px solid #444;
+   color: #fff;
+ }
+
+ .custom-input-dark:focus {
+   background-color: #2b2b2b;
+   color: #fff;
+   border-color: #f39c12;
+   box-shadow: 0 0 0 0.25rem rgba(243, 156, 18, 0.25);
+ }
+
+ .custom-input-dark::placeholder {
+   color: #a0a0a0;
+ }
+
+ .nav-pills .nav-link {
+   background-color: #333;
+   color: #fff;
+ }
+
+ .nav-pills .nav-link.active {
+   background-color: #f39c12;
+   color: #111;
+ }

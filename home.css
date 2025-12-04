@@ -1,0 +1,72 @@
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('img/ambiente.png') center/cover no-repeat;
+  min-height: 100vh;
+  padding: 12rem 0 8rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.planos-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('img/planos.jpg') center/cover no-repeat fixed;
+}
+
+.card-plan {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: rgba(255, 255, 255, 0.05);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: var(--border-radius);
+}
+
+.card-plan:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card-plan.recommended {
+  border: 2px solid var(--cor-primaria);
+  transform: scale(1.05);
+}
+
+.card-plan.recommended:hover {
+  transform: scale(1.05) translateY(-10px);
+}
+
+.card-plan .card-header {
+  background-color: var(--cor-primaria);
+  color: var(--cor-black);
+  border: none;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+.card-plan .card-price {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.card-plan .card-price span {
+  font-size: 1rem;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.card-plan ul li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card-plan ul li:last-child {
+  border-bottom: none;
+}
+
+.cta-loja-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('img/loja-banner.jpg') center/cover no-repeat fixed;
+  padding: 6rem 0;
+  color: #fff;
+}
